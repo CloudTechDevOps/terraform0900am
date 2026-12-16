@@ -11,5 +11,6 @@ resource "aws_subnet" "name" {
     vpc_id = aws_vpc.name.id
     cidr_block = "10.0.0.0/25"
 }
-
-
+resource "aws_s3_bucket" "name" {
+  bucket = "veer-nit-testing"
+}
