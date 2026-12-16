@@ -14,3 +14,7 @@ resource "aws_subnet" "name" {
 resource "aws_s3_bucket" "name" {
   bucket = "veer-nit-testing"
 }
+
+resource "aws_sns_topic" "name" {
+  name = "test-topic"
+}
