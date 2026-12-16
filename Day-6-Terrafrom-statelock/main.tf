@@ -23,3 +23,9 @@ resource "aws_subnet" "name-2" {
     vpc_id = aws_vpc.name.id
     cidr_block = "10.0.1.0/25"
 }
+
+resource "aws_instance" "name-3" {
+    ami           = "ami-0c55b159cbfafe1f0" # Replace with a valid AMI ID for your region
+    instance_type = "t2.micro"
+    subnet_id     = aws_subnet.name-2.id
+}
