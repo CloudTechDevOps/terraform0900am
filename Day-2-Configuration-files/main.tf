@@ -21,3 +21,10 @@ resource "aws_subnet" "name" {
 }
 
 
+resource "aws_instance" "dev" {
+ami = "ami-00be561c77abfcb70"
+instance_type = "t2.micro"
+subnet_id = aws_subnet.name.id
+
+  
+}
