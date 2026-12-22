@@ -3,6 +3,4 @@ resource "aws_instance" "name-3" {
     instance_type = var.instance_type
 }
 
-resource "aws_s3_bucket" "my_bucket" {
-  bucket = "dev-test-prod-bucket-nit"
-}
+
